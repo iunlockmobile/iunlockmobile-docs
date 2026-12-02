@@ -1,0 +1,8 @@
+site_name: iunlockmobile
+site_description: Documentation for iunlockmobile
+docs_dir: docs
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - IMEI and unlock checks: imei-checks.md
